@@ -1,2 +1,40 @@
 # UI_MetaVoiceSDK
- Experiments with Meta's voice SDK with Unity UI
+
+> Experiments with Meta's voice SDK with Unity UI
+
+## 📖 Overview
+A virtual reality / augmented reality exploration and development project focused on building immersive experiences using Unity and C#.
+
+## 🛠️ Built With
+* **Engine:** Unity `2022.3.14f1`
+* **Language:** C#
+### 📦 Key Plugins & SDKs
+* **com.meta.xr.sdk.all** (`60.0.0`)
+* **com.meta.xr.sdk.interaction.ovr.samples** (`60.0.0`)
+* **com.unity.collab-proxy** (`2.2.0`)
+* **com.unity.ide.rider** (`3.0.26`)
+* **com.unity.ide.visualstudio** (`2.0.22`)
+* **com.unity.ide.vscode** (`1.2.5`)
+* **com.unity.render-pipelines.universal** (`14.0.9`)
+* **com.unity.test-framework** (`1.1.33`)
+* **com.unity.textmeshpro** (`3.0.6`)
+* **com.unity.timeline** (`1.7.6`)
+* **com.unity.ugui** (`1.0.0`)
+* **com.unity.visualscripting** (`1.9.1`)
+* **com.unity.xr.oculus** (`4.1.2`)
+
+## 🚀 Getting Started
+
+### Prerequisites
+* Unity Hub and Unity Editor version **`2022.3.14f1`**
+
+### Installation
+1. Clone the repository:
+   ```sh
+   git clone https://github.com/mohitshukla02/UI_MetaVoiceSDK.git
+   ```
+2. Open the project via Unity Hub.
+3. Wait for the packages to resolve and load.
+
+## 📝 License
+**All rights reserved.** This project and its contents are strictly private. Unauthorized copying, modification, distribution, or use of this project, via any medium, is strictly prohibited.
