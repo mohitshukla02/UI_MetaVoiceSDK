@@ -1,43 +1,34 @@
 # UI_MetaVoiceSDK
 
-> Experiments with Meta's voice SDK with Unity UI
+A sandbox for driving Unity UI with Meta's Voice SDK — working out what
+dictation is actually good for in a headset before building anything on it.
 
-## 📖 Overview
-A virtual reality / augmented reality exploration and development project focused on building immersive experiences using Unity and C#.
+## Status
 
-## 🛠️ Built With
-* **Engine:** Unity `2022.3.14f1`
-* **Language:** C#
-### 📦 Key Plugins & SDKs
-* **com.meta.xr.sdk.all** (`60.0.0`)
-* **com.meta.xr.sdk.interaction.ovr.samples** (`60.0.0`)
-* **com.unity.collab-proxy** (`2.2.0`)
-* **com.unity.ide.rider** (`3.0.26`)
-* **com.unity.ide.visualstudio** (`2.0.22`)
-* **com.unity.ide.vscode** (`1.2.5`)
-* **com.unity.render-pipelines.universal** (`14.0.9`)
-* **com.unity.test-framework** (`1.1.33`)
-* **com.unity.textmeshpro** (`3.0.6`)
-* **com.unity.timeline** (`1.7.6`)
-* **com.unity.ugui** (`1.0.0`)
-* **com.unity.visualscripting** (`1.9.1`)
-* **com.unity.xr.oculus** (`4.1.2`)
+**Exploratory.** This is a spike, not a product. The project is the Voice SDK's
+dictation sample imported into a Unity XR project, plus a scratch scene for
+trying UI bindings against it. There is no original application code here yet.
 
-## 🚀 Getting Started
+The question being tested: on Quest, typing is the worst part of any interface.
+Dictation is the obvious replacement, but it only works if the UI can show
+partial transcription, recover from mishearing, and make it clear when it's
+listening. That's what the sample is being pulled apart to understand.
 
-### Prerequisites
-* Unity Hub and Unity Editor version **`2022.3.14f1`**
+## Built with
 
-### Installation
-1. Clone the repository:
-   ```sh
-   git clone https://github.com/mohitshukla02/UI_MetaVoiceSDK.git
-   ```
-2. Open the project via Unity Hub.
-3. Wait for the packages to resolve and load.
+Unity 2022.3.14f1 (URP) · Meta XR SDK 60 (Voice SDK / Wit.ai) ·
+Oculus XR Plugin 4.1.2 · Meta Quest
 
-## 📝 License
-**All rights reserved.** This project and its contents are strictly private. Unauthorized copying, modification, distribution, or use of this project, via any medium, is strictly prohibited.
+## Running it
+
+Open in Unity 2022.3.14f1. The dictation sample under
+`Assets/Samples/Meta - Voice SDK - Dictation` needs a Wit.ai app configured on
+its `WitConfiguration` asset before voice input will work.
+
+## Third-party assets
+
+Bundles the Meta XR SDK and its Voice SDK dictation sample, which remain under
+Meta's license.
 
 ## License
 
